@@ -1,7 +1,47 @@
-out/
-target/
-node_modules/
-*.class
-*.pem
+# ===== SEGREDOS: nunca versionar =====
+# Chaves privadas, keystores e senhas
+*.p12
+*.pfx
+*.jks
+*.keystore
 *.key
+*.pem
+*.der
+*.csr
 .env
+.env.*
+application-local.properties
+application-local.yml
+secrets/
+
+# O certificado PUBLICO de exemplo deve ser .cer ou .crt (nao e ignorado)
+# e fica em exemplos/certificados/
+
+# ===== Java / Maven =====
+target/
+out/
+*.class
+*.jar
+*.war
+hs_err_pid*
+
+# ===== Node / React =====
+node_modules/
+dist/
+build/
+.vite/
+npm-debug.log*
+
+# ===== IDEs e sistema =====
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
+
+# ===== Arquivos gerados em tempo de execucao =====
+armazenamento/
+tmp/
